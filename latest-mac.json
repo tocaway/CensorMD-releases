@@ -1,15 +1,15 @@
 {
-  "version": "3.2.8",
+  "version": "3.2.9",
   "published": "2026-12-13",
   "notes": [
-    "3.2.8: se eliminan el marco azul de los botones y la línea blanca de las pestañas y del Manual en ambos modos"
+    "3.2.9: desaparece el punto junto al nombre de los botones y el foco del teclado se distingue por el color en ambos modos"
   ],
   "packages": {
     "mac": {
-      "file": "CensorMD-3.2.8-macOS13-arm64.zip",
-      "size": 167605504,
-      "sha256": "736905a66e8946f9a46b589077e415938c75a4c3aa056a43fc390ef39a0e0f8b",
-      "signature": "MEYCIQDUR8J3aTFezxWTapVVjMulUirGQ7MvPtnT6zb17KY9nwIhAOCb7rYvzi2TL5osI+jGD07lTR4WwK9gAseWOh83cFSq"
+      "file": "CensorMD-3.2.9-macOS13-arm64.zip",
+      "size": 167605743,
+      "sha256": "8dea9b72924e3c0437b76aabfb0348135ad242911ecc99b37a8780b834bf271f",
+      "signature": "MEYCIQCNfnNXwp+PPPU4qgdc5hZu5lYxxkkVXUHySS7f3TLlmAIhAKXiGE5/F3VptHBaF0pvh/u99pHINtIghQbmE2LHIBsS"
     }
   }
 }
