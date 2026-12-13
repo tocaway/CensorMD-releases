@@ -1,15 +1,15 @@
 {
-  "version": "3.2.7",
+  "version": "3.2.8",
   "published": "2026-12-13",
   "notes": [
-    "3.2.7: se eliminan los recuadros sobrantes de botones y desplegables en modo claro y oscuro"
+    "3.2.8: se eliminan el marco azul de los botones y la línea blanca de las pestañas y del Manual en ambos modos"
   ],
   "packages": {
     "mac": {
-      "file": "CensorMD-3.2.7-macOS13-arm64.zip",
-      "size": 167605156,
-      "sha256": "777361b894311e002af7f0552f03db9b2d8a7466d799105323503e0865b1a641",
-      "signature": "MEQCIE0A8jAKuxZw79ZvJwnbxT4fSwUi5y/QuDcAB9QdzY2aAiB3MKL2sE9edFM51YkXyMl82d0cbShrZmwv3xVAFewDFw=="
+      "file": "CensorMD-3.2.8-macOS13-arm64.zip",
+      "size": 167605504,
+      "sha256": "736905a66e8946f9a46b589077e415938c75a4c3aa056a43fc390ef39a0e0f8b",
+      "signature": "MEYCIQDUR8J3aTFezxWTapVVjMulUirGQ7MvPtnT6zb17KY9nwIhAOCb7rYvzi2TL5osI+jGD07lTR4WwK9gAseWOh83cFSq"
     }
   }
 }
