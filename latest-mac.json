@@ -1,15 +1,15 @@
 {
-  "version": "3.2.6",
+  "version": "3.2.7",
   "published": "2026-12-13",
   "notes": [
-    "3.2.6: mejor contraste en claro y oscuro, textos más legibles y ayudas y manual revisados"
+    "3.2.7: se eliminan los recuadros sobrantes de botones y desplegables en modo claro y oscuro"
   ],
   "packages": {
     "mac": {
-      "file": "CensorMD-3.2.6-macOS13-arm64.zip",
-      "size": 167605181,
-      "sha256": "438bc23dc2343c8924d74be9c462fc5116543d17c600298c2dac61283f32edc5",
-      "signature": "MEQCIGDhvShrOYwd98p79kBKceg2FXPJSLIkIjsTkQcXaX4NAiBz8XPXzVlc/ZNXkyua8J15XNObCZ8XPBcrbTMdibVotA=="
+      "file": "CensorMD-3.2.7-macOS13-arm64.zip",
+      "size": 167605156,
+      "sha256": "777361b894311e002af7f0552f03db9b2d8a7466d799105323503e0865b1a641",
+      "signature": "MEQCIE0A8jAKuxZw79ZvJwnbxT4fSwUi5y/QuDcAB9QdzY2aAiB3MKL2sE9edFM51YkXyMl82d0cbShrZmwv3xVAFewDFw=="
     }
   }
 }
