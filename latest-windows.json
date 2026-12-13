@@ -1,21 +1,21 @@
 {
-  "version": "4.2.4",
-  "published": "2026-11-21",
+  "version": "4.2.5",
+  "published": "2026-12-13",
   "notes": [
-    "4.2.4: «Borrar todo» centrado en «Nombres manuales» (nuevo en Windows), botones con los nombres de Mac y «Ejecutar censura» de Windows igual que en Mac"
+    "4.2.5: mejor contraste en claro y oscuro, textos más legibles y ayudas y manual revisados"
   ],
   "packages": {
     "windows-setup": {
-      "file": "CensorMD-Setup-v4.2.4.exe",
-      "size": 239529268,
-      "sha256": "cb21ca21732b70961ea5b50694a5e9c7ed4459cbd7f9836a6b163eb50c943d9d",
-      "signature": "MEUCIDBxRD8g8uDcEsYA8hHb4L6iwxEKmMZNY61MEQ5wYfFXAiEA+rc9KW/u6GbzLYzs4O7egw5lpMHimvjawWsEwfmVPS4="
+      "file": "CensorMD-Setup-v4.2.5.exe",
+      "size": 241900852,
+      "sha256": "45f595f7add010f2d9b2dbef8193a6ec69cf9403de27c40d56d379c39a76f735",
+      "signature": "MEUCICZnRIFQIAn5vNmyWY0Pajvjde4TnMpmWj6CwPbplLcNAiEAtGaKBUhjQAW2WCJenOCxj51zzd3cyloB5sPugfDFGsE="
     },
     "windows-portable": {
-      "file": "CensorMD-portable-v4.2.4.exe",
-      "size": 87149056,
-      "sha256": "abd03a4411caf89d5d239fb9485fc54f46409fb0ad6818f70fb8a1d352e094d2",
-      "signature": "MEQCIFaGTVjHnTlwKRdz6TduhCkBVP1TCbL5qMw52SzpMXd+AiBYQiWoEaxzKwFT0kyYltZnmIk1XoHgickIMmY7GYNIuA=="
+      "file": "CensorMD-portable-v4.2.5.exe",
+      "size": 89597440,
+      "sha256": "42480609ddf4674b7550ad53db84e1bbf187543c20e9e307e261bf4c1c93c793",
+      "signature": "MEQCIAlalBD3xKLMtGhm+q3LVv5EpRa1mm7tdEwENp2+WvVUAiBD8ZX49LHDgDjLvWHq/9QZXoIM9z/KuMkaPTlx8AoYhQ=="
     }
   }
 }
