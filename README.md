@@ -8,7 +8,7 @@ Las versiones están en [Releases](https://github.com/tocaway/CensorMD-releases/
 
 1. Descarga `CensorMD-X.Y.Z-macOS13-arm64.dmg` de la última versión «CensorMD Mac».
 2. Ábrelo y arrastra **CensorMD** a **Aplicaciones**.
-3. La primera vez: clic derecho sobre CensorMD → **Abrir** → **Abrir**. Si el Mac dice que no puede comprobarla, ve a **Ajustes del Sistema → Privacidad y seguridad** y pulsa **Abrir igualmente**.
+3. Abre CensorMD desde Aplicaciones. La primera vez, si el Mac la bloquea, cierra el aviso sin mover la app a la Papelera, ve a **Ajustes del Sistema → Privacidad y seguridad** y pulsa **Abrir igualmente**.
 
 Para actualizar, CensorMD debe estar en **Aplicaciones** (no abierta desde el DMG).
 
